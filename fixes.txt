@@ -3,3 +3,4 @@ fixed another bug
 bug detected and fixed the bug 
 fourth bug fixed
 fifth bug fixed 
+added the sixth bug and fixed it
