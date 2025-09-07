@@ -2,3 +2,4 @@ this is the file1.txt for the git coursee
 adding more lines to file1.txt
 added some more content to the file 
 2026 footer note is added
+im trying to push the changes into the git hub
