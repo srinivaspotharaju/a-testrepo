@@ -1,6 +1,8 @@
 this is the file1.txt for the git coursee
 adding more lines to file1.txt
 added some more content to the file 
+
 added another marketing messafe section
 added the footer section
 2026 is coming
+
